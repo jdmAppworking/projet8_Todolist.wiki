@@ -7,6 +7,8 @@
 ## Ajouter une tâche
 
 ![ajouter une tache](http://chalet-et-caviar.hebergratuit.net/image_p8/todo_nom.png)
+
+[[blob/master/todo_nom.jpg]]
 Pour ajouter une tâche à la liste des tâches affichées, il faut d'abord **entrer le nom** de la tâche dans le champs et ensuite appuyer sur la touche **"Entrer"**.
 
 ## Supprimer une tâche
