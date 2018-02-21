@@ -8,9 +8,9 @@ Celui-ci est un site qui permet de proposer aux utilisateurs un service de todo 
 
 ## Le site se décompose en plusieurs fichiers :
 
-* Dossier "js"           `//Regroupe la plupart des fichiers JavaScript necessaires au bon fonctionnement du site ` 
-* Dossier "node_module"        `//Regroupe les fichiers utilisés pour le module node` 
-* Dossier "test"          `//Dossier qui regroupe les fonctions utilisés pour les tests unitaires du projet`
-* "index.html"         `//Page principale ou s'affiche tout le site`
-* "licence.md"         `//Document présentant la licence de la version`
-* "package.json"      `//package qui permet de déclarer les dépendances pour Jasmine`
+* Dossier "js"        <br>   `//Regroupe la plupart des fichiers JavaScript necessaires au bon fonctionnement du site ` 
+* Dossier "node_module"  <br>      `//Regroupe les fichiers utilisés pour le module node` 
+* Dossier "test"    <br>      `//Dossier qui regroupe les fonctions utilisés pour les tests unitaires du projet`
+* "index.html"    <br>     `//Page principale ou s'affiche tout le site`
+* "licence.md"   <br>      `//Document présentant la licence de la version`
+* "package.json"  <br>    `//package qui permet de déclarer les dépendances pour Jasmine`
