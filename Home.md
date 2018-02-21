@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki du Projet 8 Todolist !
 
-Sur cet partie vous retrouverez  la documentation technique du projet !
+Sur cette partie vous retrouverez  la documentation technique du projet !
 Celui-ci est un site qui permet de proposer aux utilisateurs un service de todo list afin de mieux organiser leur journée.
 ![image représentant le service](https://user.oc-static.com/upload/2017/10/19/15083988221397_Screen%20Shot%202017-10-17%20at%2010.52.21%20AM.png)
 
