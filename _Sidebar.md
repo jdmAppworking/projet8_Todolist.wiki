@@ -1,4 +1,4 @@
-    [Home](https://github.com/jdmAppworking/projet8_Todolist/wiki)
+    [Home](https://github.com/jdmAppworking/projet8_Todolist/wiki.html)
 
 ***
 
